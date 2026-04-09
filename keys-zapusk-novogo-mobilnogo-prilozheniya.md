@@ -67,23 +67,23 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 ---
 
@@ -97,27 +97,27 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 ---
 
@@ -131,27 +131,27 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 ---
 
@@ -165,27 +165,27 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 ---
 
@@ -199,27 +199,27 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 ---
 
@@ -233,27 +233,27 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   C
 
 ---
 
@@ -267,26 +267,26 @@ title: Кейс «Запуск нового мобильного приложе�
 
 *  {% colwidth=[97.5] %}
 
-   A
+   A/I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   I
 
 *  {% colwidth=[97.5] %}
 
-   
+   R
 
 {% /table %}
